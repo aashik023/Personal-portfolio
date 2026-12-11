@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aashik H — Electronics and Communication Engineering student, embedded systems and software enthusiast." />
+  <meta name="theme-color" content="#08111f" />
+  <title>Aashik H | ECE & Embedded Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Aashik home">AASHIK<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Switch theme">☼</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & COLLABORATION</div>
+        <p class="hello">Hello, I'm</p>
+        <h1>Aashik <span class="gradient-text">H.</span></h1>
+        <h2>I'm an <span id="typingText">ECE Student</span><span class="typing-cursor">|</span></h2>
+        <p class="hero-description">I explore the intersection of electronics, embedded systems and software to build practical solutions for real-world problems.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore projects <span>↗</span></a>
+          <a class="button button-ghost" href="#contact">Let's connect</a>
+        </div>
+        <div class="hero-meta"><span>📍 Coimbatore, India</span><span>⚡ Electronics • Code • Innovation</span></div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Decorative electronics circuit illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="chip-card"><div class="chip-top"><span>ECE / 01</span><span class="chip-led"></span></div><div class="chip-symbol">⌘</div><div class="chip-name">BUILD<span>_</span>CREATE</div><div class="chip-bottom">HARDWARE × SOFTWARE</div></div>
+        <span class="float-tag tag-one">&lt; C++ /&gt;</span><span class="float-tag tag-two">ESP32 · IoT</span><span class="float-tag tag-three">IDEAS → PROTOTYPES</span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / WHO I AM</p><h2>About <span class="gradient-text">me</span></h2><p>A curious learner with an engineering mindset.</p></div>
+      <div class="about-grid">
+        <article class="panel about-text reveal"><h3>Turning curiosity into creation.</h3><p>I am a first-year B.E. Electronics and Communication Engineering student interested in understanding how technology works — from circuits and sensors to code and connected devices.</p><p>I enjoy learning by building prototypes, experimenting with components and exploring how engineering can make everyday tasks easier.</p><div class="quick-facts"><div><strong>ECE</strong><span>Academic focus</span></div><div><strong>Build</strong><span>Learning approach</span></div><div><strong>Explore</strong><span>Mindset</span></div></div></article>
+        <article class="panel focus-panel reveal"><p class="eyebrow">CURRENT INTERESTS</p><div class="interest"><span>⌁</span><div><strong>Embedded Systems</strong><small>Microcontrollers, sensors and automation</small></div></div><div class="interest"><span>⌘</span><div><strong>Software Development</strong><small>Programming and web technologies</small></div></div><div class="interest"><span>◉</span><div><strong>IoT & Innovation</strong><small>Connected devices and useful prototypes</small></div></div><div class="interest"><span>＋</span><div><strong>Problem Solving</strong><small>Turning everyday needs into ideas</small></div></div></article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills"><div class="container">
+      <div class="section-heading reveal"><p class="eyebrow">02 / WHAT I WORK WITH</p><h2>Technical <span class="gradient-text">toolkit</span></h2><p>Technologies and tools I am learning and exploring.</p></div>
+      <div class="filter-row skill-filters reveal" role="group" aria-label="Filter skills"><button class="filter-btn active" data-skill="all">All</button><button class="filter-btn" data-skill="code">Programming</button><button class="filter-btn" data-skill="hardware">Hardware</button><button class="filter-btn" data-skill="tools">Tools</button></div>
+      <div class="skills-grid">
+        <article class="skill-card panel reveal" data-category="code"><div class="skill-icon">{ }</div><h3>Programming</h3><p>C · C++ · Python · JavaScript</p><div class="skill-line"><span style="width:72%"></span></div><small>Learning through practice</small></article>
+        <article class="skill-card panel reveal" data-category="code"><div class="skill-icon">&lt;/&gt;</div><h3>Web Development</h3><p>HTML · CSS · JavaScript</p><div class="skill-line"><span style="width:78%"></span></div><small>Learning through practice</small></article>
+        <article class="skill-card panel reveal" data-category="hardware"><div class="skill-icon">▦</div><h3>Embedded Systems</h3><p>ESP32 · Arduino · Sensors</p><div class="skill-line"><span style="width:68%"></span></div><small>Learning through practice</small></article>
+        <article class="skill-card panel reveal" data-category="tools"><div class="skill-icon">⚙</div><h3>Developer Tools</h3><p>Git · GitHub · Arduino IDE</p><div class="skill-line"><span style="width:65%"></span></div><small>Learning through practice</small></article>
+      </div>
+      <p class="small-note">Skill indicators are illustrative, not formal proficiency ratings.</p>
+    </div></section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">03 / SELECTED WORK</p><h2>Featured <span class="gradient-text">projects</span></h2><p>Experiments and prototypes across electronics and software.</p></div>
+      <div class="filter-row project-filters reveal" role="group" aria-label="Filter projects"><button class="filter-btn active" data-project="all">All projects</button><button class="filter-btn" data-project="embedded">Embedded</button><button class="filter-btn" data-project="biomedical">Biomedical</button><button class="filter-btn" data-project="software">Software</button></div>
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card panel reveal" data-category="biomedical embedded" data-project-id="heart"><div class="project-top"><span class="project-number">01</span><span class="project-type">BIOMEDICAL / EMBEDDED</span></div><div class="project-art art-heart">♡<i>〰</i></div><h3>ESP32 Heart Sound Recorder</h3><p>A prototype concept for capturing and storing heart-sound audio using an ESP32-based system.</p><div class="tags"><span>ESP32</span><span>MAX9814</span><span>MicroSD</span></div><button class="text-link project-open" data-open="heart">View details ↗</button></article>
+        <article class="project-card panel reveal" data-category="embedded" data-project-id="stick"><div class="project-top"><span class="project-number">02</span><span class="project-type">ASSISTIVE / EMBEDDED</span></div><div class="project-art art-stick">⌁<i>◉</i></div><h3>Smart Blind Walking Stick</h3><p>An assistive prototype concept that detects nearby obstacles and provides alerts.</p><div class="tags"><span>Ultrasonic</span><span>Arduino</span><span>Buzzer</span></div><button class="text-link project-open" data-open="stick">View details ↗</button></article>
+        <article class="project-card panel reveal" data-category="embedded" data-project-id="temp"><div class="project-top"><span class="project-number">03</span><span class="project-type">SENSING / EMBEDDED</span></div><div class="project-art art-temp">°<i>C</i></div><h3>Digital Temperature Monitor</h3><p>A digital temperature monitoring prototype using a microcontroller and sensor.</p><div class="tags"><span>Arduino UNO</span><span>DS18B20</span><span>OneWire</span></div><button class="text-link project-open" data-open="temp">View details ↗</button></article>
+        <article class="project-card panel reveal" data-category="software" data-project-id="fitness"><div class="project-top"><span class="project-number">04</span><span class="project-type">SOFTWARE / AI</span></div><div class="project-art art-ai">✳<i>AI</i></div><h3>Fitness & Nutrition AI Agent</h3><p>A software concept for logging fitness and nutrition information through a conversational bot.</p><div class="tags"><span>Python</span><span>SQLite</span><span>Telegram</span></div><button class="text-link project-open" data-open="fitness">View details ↗</button></article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="journey"><div class="container">
+      <div class="section-heading reveal"><p class="eyebrow">04 / MY JOURNEY</p><h2>Learning & <span class="gradient-text">leadership</span></h2><p>Education, teamwork and opportunities to grow.</p></div>
+      <div class="timeline"><article class="timeline-item reveal"><span class="timeline-dot"></span><div class="panel timeline-card"><span class="timeline-date">CURRENT</span><h3>B.E. Electronics & Communication Engineering</h3><p>First-year undergraduate student — KPR Institute of Engineering and Technology, Coimbatore.</p></div></article><article class="timeline-item reveal"><span class="timeline-dot"></span><div class="panel timeline-card"><span class="timeline-date">LEADERSHIP</span><h3>Technical Presentation Lead</h3><p>Contributed as a lead for a Unit 3 technical presentation.</p></div></article><article class="timeline-item reveal"><span class="timeline-dot"></span></div></article></div>
+    </div></section>
+
+    <section class="section container" id="contact"><div class="contact-panel panel reveal"><div><p class="eyebrow">05 / GET IN TOUCH</p><h2>Have an idea?<br><span class="gradient-text">Let's build it.</span></h2><p>I'm interested in learning, collaborating and discussing engineering projects.</p><div class="contact-actions"><a class="button button-primary" id="emailLink" href="mailto:YOUR_EMAIL@example.com">Send an email ↗</a><button class="button button-ghost" id="copyEmail">Copy email</button></div><p class="small-note" id="contactFeedback" aria-live="polite">Replace the sample email and social links with your details.</p></div><div class="contact-side"><div class="contact-orb">✉</div><p>CONNECT<br>COLLABORATE<br>CREATE<span>_</span></p><div class="social-links"><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">AASHIK<span>.</span></a><p>Designed & built with curiosity. © <span id="currentYear"></span> Aashik H.</p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-backdrop" data-close-modal></div><div class="modal-content panel"><button class="modal-close" id="modalClose" aria-label="Close project details">×</button><p class="eyebrow" id="modalCategory">PROJECT DETAILS</p><h2 id="modalTitle">Project title</h2><p id="modalDescription"></p><h3>Highlights</h3><ul id="modalHighlights"></ul><div class="tags" id="modalTags"></div></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
